@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TATA LINO</string>
+    <string name="tagline">Tumandang Matalino</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_mascot">TATA LINO mascot</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_decks">My Decks</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_stats">Statistics</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Profile setup -->
+    <string name="welcome_title">Welcome to TATA LINO!</string>
+    <string name="label_name">What should we call you?</string>
+    <string name="hint_name">Enter your name</string>
+    <string name="label_age">How old are you? (optional)</string>
+    <string name="hint_age">Enter your age</string>
+    <string name="btn_get_started">Let\'s Get Started!</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="error_name_required">Please enter your name</string>
+    <string name="error_age_invalid">Enter an age between 1 and 120</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Welcome back, %1$s!</string>
+    <string name="home_motto">Small steps today, big results tomorrow!</string>
+    <string name="home_stat_decks">Decks</string>
+    <string name="home_stat_cards">Flashcards</string>
+    <string name="btn_flashcards">Flashcards</string>
+    <string name="btn_quiz">Quiz</string>
+    <string name="home_recent">Recently Studied Decks</string>
+
+    <!-- My Decks -->
+    <string name="decks_title">My Decks</string>
+    <string name="search_decks">Search decks…</string>
+    <string name="decks_empty">No decks to show.\nTap + to create one.</string>
+    <string name="cd_add">Add</string>
+    <plurals name="card_count">
+        <item quantity="one">%d card</item>
+        <item quantity="other">%d cards</item>
+    </plurals>
+    <string name="action_new_deck">New deck</string>
+    <string name="action_new_card">New flashcard</string>
+    <string name="action_study">Study</string>
+    <string name="action_quiz">Take a quiz</string>
+    <string name="action_add_card">Add flashcard</string>
+    <string name="action_edit_deck">Edit deck</string>
+    <string name="action_delete_deck">Delete deck</string>
+    <string name="dialog_new_deck">New deck</string>
+    <string name="dialog_edit_deck">Edit deck</string>
+    <string name="hint_deck_name">Deck name</string>
+    <string name="hint_deck_desc">Description (optional)</string>
+    <string name="error_deck_name">Deck name is required</string>
+    <string name="dialog_delete_deck_title">Delete deck?</string>
+    <string name="dialog_delete_deck_msg">\"%1$s\" and all of its flashcards will be deleted.</string>
+    <string name="deck_no_cards">This deck has no flashcards yet. Add some first!</string>
+
+    <!-- Create flashcard -->
+    <string name="create_title">Create Flashcard</string>
+    <string name="edit_card_title">Edit Flashcard</string>
+    <string name="label_deck">Deck</string>
+    <string name="label_question">Question</string>
+    <string name="label_answer">Answer</string>
+    <string name="hint_question">Enter your question…</string>
+    <string name="hint_answer">Enter the answer…</string>
+    <string name="error_question_required">Please enter a question</string>
+    <string name="error_answer_required">Please enter an answer</string>
+    <string name="card_saved">Flashcard saved</string>
+    <string name="need_deck_first">Create a deck first!</string>
+
+    <!-- Flashcard study -->
+    <string name="tap_to_flip">Tap to flip</string>
+    <string name="side_question">QUESTION</string>
+    <string name="side_answer">ANSWER</string>
+    <string name="btn_study_timer">Study timer</string>
+    <string name="btn_shuffle">Shuffle</string>
+    <string name="shuffled">Cards shuffled</string>
+    <string name="cd_prev_card">Previous card</string>
+    <string name="cd_next_card">Next card</string>
+    <string name="action_edit_card">Edit card</string>
+    <string name="action_delete_card">Delete card</string>
+    <string name="dialog_delete_card_title">Delete this card?</string>
+    <string name="dialog_delete_card_msg">This flashcard will be permanently deleted.</string>
+
+    <!-- Recently studied -->
+    <string name="recent_title">Recently Studied Decks</string>
+    <string name="recent_empty">You haven\'t studied any decks yet.</string>
+    <string name="studied_today">Studied today</string>
+    <string name="studied_yesterday">Studied yesterday</string>
+    <string name="days_ago">%1$d days ago</string>
+
+    <!-- Quiz (Batch 2) -->
+    <string name="pick_deck_title">Choose a deck for your quiz</string>
+    <string name="no_quiz_decks">Create a deck with at least one flashcard first.</string>
+    <string name="len_title">Custom Quiz Length</string>
+    <string name="len_choose">Choose Number of Questions</string>
+    <string name="len_all">ALL</string>
+    <string name="btn_start_quiz">Start Quiz</string>
+    <string name="quiz_title">Quiz</string>
+    <string name="next">Next</string>
+    <string name="finish">Finish</string>
+    <string name="quit_title">Quit quiz?</string>
+    <string name="quit_msg">Your progress in this quiz will be lost.</string>
+    <string name="quit">Quit</string>
+    <string name="tf_statement">%1$s\n\nProposed answer: %2$s\n\nIs this answer correct?</string>
+    <string name="opt_true">True</string>
+    <string name="opt_false">False</string>
+    <string name="result_great">Great job!</string>
+    <string name="result_good">Good effort!</string>
+    <string name="result_keep">Keep practicing!</string>
+    <string name="result_score_label">Your Score</string>
+    <string name="result_percent">%1$d%%</string>
+    <string name="result_correct">(%1$d/%2$d correct)</string>
+    <string name="result_time">Time taken: %1$s</string>
+    <string name="result_time_up">Time ran out. Unanswered questions count as incorrect.</string>
+    <string name="btn_retake">Retake Quiz</string>
+    <string name="btn_back_home">Back to Home</string>
+    <string name="review_title">Review your answers</string>
+    <string name="review_your">Your answer: %1$s</string>
+    <string name="review_correct">Correct answer: %1$s</string>
+    <string name="no_answer">No answer</string>
+    <string name="cd_trophy">Trophy</string>
+
+    <!-- Study timer (Batch 3) -->
+    <string name="ok">OK</string>
+    <string name="timer_title">Study Timer</string>
+    <string name="timer_remaining">Time remaining</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_reset">Reset</string>
+    <string name="m15">15m</string>
+    <string name="m25">25m</string>
+    <string name="m30">30m</string>
+    <string name="m45">45m</string>
+    <string name="btn_custom">Custom</string>
+    <string name="dialog_custom_title">Custom duration</string>
+    <string name="hint_minutes">Minutes (1-180)</string>
+    <string name="error_minutes">Enter a number from 1 to 180</string>
+    <string name="timer_done_title">Time\'s up!</string>
+    <string name="timer_done_msg">Nice focus session. Take a short break.</string>
+    <string name="cd_start">Start timer</string>
+    <string name="cd_pause">Pause timer</string>
+    <string name="cd_reset">Reset timer</string>
+
+    <!-- Statistics (Batch 3) -->
+    <string name="stats_title">Statistics</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_quizzes">Quizzes</string>
+    <string name="tab_study_time">Study Time</string>
+    <string name="stat_total_quizzes">Total Quizzes</string>
+    <string name="stat_avg_score">Average Score</string>
+    <string name="stat_cards_reviewed">Flashcards Reviewed</string>
+    <string name="stat_total_time">Total Study Time</string>
+    <string name="weekly_title">Weekly Study Activity</string>
+    <string name="cd_chart">Bar chart of minutes studied each day this week</string>
+    <string name="quizzes_empty">No quizzes taken yet.</string>
+    <string name="quiz_row_detail">%1$d/%2$d correct  \u2022  %3$s</string>
+    <string name="today">Today</string>
+    <string name="this_week">This week</string>
+    <string name="no_study">No study</string>
+
+    <!-- Settings (Batch 3) -->
+    <string name="settings_title">Settings</string>
+    <string name="setting_account">Account</string>
+    <string name="setting_appearance">Appearance</string>
+    <string name="setting_reminders">Study Reminders</string>
+    <string name="setting_about">About Tata Lino</string>
+    <string name="theme_choose">Choose Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="mode_light">Light Mode</string>
+    <string name="mode_dark">Dark Mode</string>
+    <string name="mode_system">System default</string>
+    <string name="account_sub_age">%1$s, %2$d years old</string>
+    <string name="reminder_off">Off</string>
+    <string name="reminder_change">Change time</string>
+    <string name="reminder_turn_off">Turn off</string>
+    <string name="reminder_picker_title">Remind me daily at</string>
+    <string name="reminder_set">Daily reminder set for %1$s</string>
+    <string name="reminder_disabled">Reminder turned off</string>
+    <string name="reminder_perm_denied">Allow notifications in system settings to receive reminders.</string>
+    <string name="reminder_channel">Study reminders</string>
+    <string name="notif_title">Time to study!</string>
+    <string name="notif_text">A few flashcards a day keep forgetting away.</string>
+    <string name="about_title">About TATA LINO</string>
+    <string name="about_message">Tumandang Matalino\n\nVersion 1.0\n\nA quiz and flashcard app built for the Mobile Application Development final project.</string>
+
+    <string name="coming_soon">Coming soon</string>
+</resources>

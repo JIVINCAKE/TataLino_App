@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TataLino" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tl_primary</item>
+        <item name="colorPrimaryVariant">@color/tl_burgundy_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/tl_gold</item>
+        <item name="colorSecondaryVariant">@color/tl_gold</item>
+        <item name="colorOnSecondary">@color/tl_text_main</item>
+        <item name="colorSurface">@color/tl_surface</item>
+        <item name="colorOnSurface">@color/tl_text_primary</item>
+        <item name="android:colorBackground">@color/tl_background</item>
+        <item name="colorOnBackground">@color/tl_text_primary</item>
+        <item name="android:textColorPrimary">@color/tl_text_primary</item>
+        <item name="android:textColorSecondary">@color/tl_text_muted</item>
+        <item name="android:statusBarColor">@color/tl_background</item>
+        <item name="android:navigationBarColor">@color/tl_surface</item>
+        <item name="android:windowLightStatusBar">@bool/tl_light_status</item>
+    </style>
+</resources>

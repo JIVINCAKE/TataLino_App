@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tl_primary">#B83A5E</color>
+    <color name="tl_background">#1F1319</color>
+    <color name="tl_surface">#2D1C25</color>
+    <color name="tl_text_primary">#FFF5E9</color>
+    <color name="tl_text_muted">#CDB8BF</color>
+    <color name="tl_accent_text">#E9B9BD</color>
+    <color name="tl_card_answer">#4A2A37</color>
+    <color name="tl_correct">#81C784</color>
+    <color name="tl_incorrect">#EF9A9A</color>
+</resources>

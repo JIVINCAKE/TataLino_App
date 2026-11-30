@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Official TATA LINO palette -->
+    <color name="tl_burgundy">#861638</color>
+    <color name="tl_burgundy_dark">#5E0F27</color>
+    <color name="tl_cream">#FFF5E9</color>
+    <color name="tl_gold">#F5B544</color>
+    <color name="tl_dusty_pink">#E9B9BD</color>
+    <color name="tl_text_main">#351B27</color>
+    <color name="tl_text_secondary">#806B72</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Semantic colors (overridden in values-night for dark mode) -->
+    <color name="tl_primary">#861638</color>
+    <color name="tl_background">#FFF5E9</color>
+    <color name="tl_surface">#FFFFFF</color>
+    <color name="tl_text_primary">#351B27</color>
+    <color name="tl_text_muted">#806B72</color>
+    <color name="tl_accent_text">#861638</color>
+    <color name="tl_card_answer">#FBE3E5</color>
+    <color name="tl_correct">#2E7D32</color>
+    <color name="tl_incorrect">#C62828</color>
+</resources>
