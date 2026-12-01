@@ -6,7 +6,7 @@ Tata Lino is an offline-first Android app for creating flashcards and quizzing y
 
 Download the Apk Link: https://drive.google.com/drive/folders/1XCfehmAAr4XMhvkzMvNEh38D74SkZ6Gi?usp=sharing 
 
-Github Repository:
+Github Repository: https://github.com/JIVINCAKE/TataLino_App
 
 Features
 Decks: Create decks for any category (Math, Science, Computer Science, anything). Edit, delete, and search them.
